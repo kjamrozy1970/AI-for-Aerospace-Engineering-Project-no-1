@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.10.25)  29 NOV 2026 15:51
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.10.25)  29 NOV 2026 15:58
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1562,7 +1562,7 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 Here is how much of TeX's memory you used:
  29768 strings out of 469515
  599166 string characters out of 5470806
- 960456 words of memory out of 5000000
+ 960067 words of memory out of 5000000
  57829 multiletter control sequences out of 15000+600000
  641221 words of font info for 88 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
@@ -1579,7 +1579,7 @@ ype1/public/nanumtype1/nanumgtmc2.pfb></usr/share/texmf-dist/fonts/type1/public
 /nanumtype1/nanumgtmc7.pfb></usr/share/texmf-dist/fonts/type1/public/nanumtype1
 /nanumgtmc8.pfb></usr/share/texmf-dist/fonts/type1/public/nanumtype1/nanumgtmc9
 .pfb>
-Output written on main.pdf (16 pages, 8578133 bytes).
+Output written on main.pdf (16 pages, 8578025 bytes).
 PDF statistics:
  285 PDF objects out of 1000 (max. 8388607)
  146 compressed objects within 2 object streams
