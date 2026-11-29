@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.10.25)  23 NOV 2026 21:05
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.10.25)  29 NOV 2026 15:51
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -905,11 +905,15 @@ File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\\' on input line 27.
+(hyperref)                removing `\\' on input line 28.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\color' on input line 36.
+(hyperref)                removing `\\' on input line 28.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\color' on input line 38.
 
 (/usr/share/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
@@ -917,32 +921,32 @@ File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 ) (./main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for LUC/nanummj/m/n on input line 36.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 38.
+LaTeX Font Info:    ... okay on input line 38.
+LaTeX Font Info:    Checking defaults for LUC/nanummj/m/n on input line 38.
 LaTeX Font Info:    Trying to load font information for LUC+nanummj on input li
-ne 36.
+ne 38.
 
 (/usr/share/texmf-dist/tex/latex/nanumtype1/lucnanummj.fd
 File: lucnanummj.fd 2013/02/12 v0.1 Nanum Myeongjo font definitions
 )
-LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    ... okay on input line 38.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1000,64 +1004,64 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-Package hyperref Info: Link coloring OFF on input line 36.
+Package hyperref Info: Link coloring OFF on input line 38.
  (./main.out)
 (./main.out)
 \@outlinefile=\write6
 \openout6 = `main.out'.
 
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 36.
+(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 38.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 36.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 38.
 \symnumbers=\mathgroup6
 \sympureletters=\mathgroup7
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
-(Font)                  OT1/cmss/m/n --> OT1/cmr/m/n on input line 36.
-LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 36.
+(Font)                  OT1/cmss/m/n --> OT1/cmr/m/n on input line 38.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 38.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 36.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 38.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 36.
-LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 36.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 38.
+LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 38.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/m/n on input line 36.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/m/n on input line 38.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> OT1/cmss/m/n on input line 36.
-LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 36.
+(Font)                  OT1/cmss/bx/n --> OT1/cmss/m/n on input line 38.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 38.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> OT1/cmss/m/it on input line 36.
+(Font)                  OT1/cmr/m/it --> OT1/cmss/m/it on input line 38.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> OT1/cmss/m/it on input line 36.
-LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 36.
+(Font)                  OT1/cmr/bx/it --> OT1/cmss/m/it on input line 38.
+LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 38.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 36.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 38.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 36.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 38.
 LaTeX Font Info:    Overwriting symbol font `numbers' in version `bold'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/b/n on input line 36.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/b/n on input line 38.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
-(Font)                  OT1/cmss/m/it --> OT1/cmss/b/it on input line 36.
+(Font)                  OT1/cmss/m/it --> OT1/cmss/b/it on input line 38.
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `bold'
-(Font)                  OT1/cmss/b/n --> OT1/cmr/b/n on input line 36.
+(Font)                  OT1/cmss/b/n --> OT1/cmr/b/n on input line 38.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmss/b/n --> OT1/cmss/b/n on input line 36.
+(Font)                  OT1/cmss/b/n --> OT1/cmss/b/n on input line 38.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/b/n on input line 36.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/b/n on input line 38.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmss/m/it --> OT1/cmss/b/it on input line 36.
+(Font)                  OT1/cmss/m/it --> OT1/cmss/b/it on input line 38.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/b/n on input line 36.
-LaTeX Font Info:    Redeclaring symbol font `pureletters' on input line 36.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/b/n on input line 38.
+LaTeX Font Info:    Redeclaring symbol font `pureletters' on input line 38.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `normal'
 (Font)                  OT1/cmss/m/it --> OT1/mathkerncmss/m/sl on input line 3
-6.
+8.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
 (Font)                  OT1/cmss/b/it --> OT1/mathkerncmss/m/sl on input line 3
-6.
+8.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
 (Font)                  OT1/mathkerncmss/m/sl --> OT1/mathkerncmss/bx/sl on inp
-ut line 36.
+ut line 38.
 
 (/usr/share/texmf-dist/tex/latex/translator/translator-basic-dictionary-English
 .dict
@@ -1086,14 +1090,14 @@ Dictionary: translator-theorem-dictionary, Language: English
 \c@lstlisting=\count390
  (./main.nav)
 LaTeX Font Info:    Trying to load font information for LUC+nanumgt on input li
-ne 40.
+ne 42.
  (/usr/share/texmf-dist/tex/latex/nanumtype1/lucnanumgt.fd
 File: lucnanumgt.fd 2013/02/12 v0.1 Nanum Gothic font definitions
 )
 <./images/slide_template.png, id=29, 1156.32pt x 650.43pt>
 File: ./images/slide_template.png Graphic file (type png)
 <use ./images/slide_template.png>
-Package pdftex.def Info: ./images/slide_template.png  used on input line 40.
+Package pdftex.def Info: ./images/slide_template.png  used on input line 42.
 (pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
  [1
 
@@ -1101,219 +1105,219 @@ Package pdftex.def Info: ./images/slide_template.png  used on input line 40.
 g>] (./main.toc)
 File: ./images/slide_template.png Graphic file (type png)
 <use ./images/slide_template.png>
-Package pdftex.def Info: ./images/slide_template.png  used on input line 46.
+Package pdftex.def Info: ./images/slide_template.png  used on input line 48.
 (pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
  [2
 
 ]
-<./images/rover_scan.png, id=66, 842.14626pt x 685.56125pt>
+<./images/rover_scan.png, id=61, 842.14626pt x 685.56125pt>
 File: ./images/rover_scan.png Graphic file (type png)
 <use ./images/rover_scan.png>
-Package pdftex.def Info: ./images/rover_scan.png  used on input line 63.
+Package pdftex.def Info: ./images/rover_scan.png  used on input line 65.
 (pdftex.def)             Requested size: 191.20082pt x 155.64636pt.
 File: ./images/slide_template.png Graphic file (type png)
 <use ./images/slide_template.png>
-Package pdftex.def Info: ./images/slide_template.png  used on input line 63.
+Package pdftex.def Info: ./images/slide_template.png  used on input line 65.
 (pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
  [3
 
  <./images/rover_scan.png>]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 119
+LaTeX Font Info:    Trying to load font information for U+msa on input line 121
 .
 
 (/usr/share/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 119
+LaTeX Font Info:    Trying to load font information for U+msb on input line 121
 .
 
 (/usr/share/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    Trying to load font information for OT1+mathkerncmss on inp
-ut line 119.
+ut line 121.
 
 (/usr/share/texmf-dist/tex/latex/sansmathaccent/ot1mathkerncmss.fd
 File: ot1mathkerncmss.fd 2020/01/31 Fontinst v1.933 font definitions for OT1/ma
 thkerncmss.
 )
-Overfull \hbox (17.38304pt too wide) in paragraph at lines 119--119
+Overfull \hbox (17.38304pt too wide) in paragraph at lines 121--121
  [][] 
  []
 
 File: ./images/slide_template.png Graphic file (type png)
 <use ./images/slide_template.png>
-Package pdftex.def Info: ./images/slide_template.png  used on input line 119.
+Package pdftex.def Info: ./images/slide_template.png  used on input line 121.
 (pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
 [4
 
 ]
 File: ./images/slide_template.png Graphic file (type png)
 <use ./images/slide_template.png>
-Package pdftex.def Info: ./images/slide_template.png  used on input line 147.
+Package pdftex.def Info: ./images/slide_template.png  used on input line 149.
 (pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
  [5
 
 ]
-<../images/simulation.png, id=81, 1445.4pt x 813.0375pt>
+<../images/simulation.png, id=76, 1445.4pt x 813.0375pt>
 File: ../images/simulation.png Graphic file (type png)
 <use ../images/simulation.png>
-Package pdftex.def Info: ../images/simulation.png  used on input line 157.
+Package pdftex.def Info: ../images/simulation.png  used on input line 159.
 (pdftex.def)             Requested size: 298.75394pt x 168.05083pt.
 File: ./images/slide_template.png Graphic file (type png)
 <use ./images/slide_template.png>
-Package pdftex.def Info: ./images/slide_template.png  used on input line 157.
+Package pdftex.def Info: ./images/slide_template.png  used on input line 159.
 (pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
  [6
 
  <../images/simulation.png (PNG copy)>]
-<../images/circle_250episodes/rover.png, id=86, 574.5465pt x 460.26956pt>
+<../images/circle_250episodes/rover.png, id=81, 574.5465pt x 460.26956pt>
 File: ../images/circle_250episodes/rover.png Graphic file (type png)
 <use ../images/circle_250episodes/rover.png>
 Package pdftex.def Info: ../images/circle_250episodes/rover.png  used on input 
-line 183.
+line 185.
 (pdftex.def)             Requested size: 127.47125pt x 102.11642pt.
-<../images/circle_500episodes/rover.png, id=87, 574.5465pt x 460.26956pt>
+<../images/circle_500episodes/rover.png, id=82, 574.5465pt x 460.26956pt>
 File: ../images/circle_500episodes/rover.png Graphic file (type png)
 <use ../images/circle_500episodes/rover.png>
 Package pdftex.def Info: ../images/circle_500episodes/rover.png  used on input 
-line 183.
+line 185.
 (pdftex.def)             Requested size: 127.47125pt x 102.11642pt.
-<../images/circle_1000episodes/rover.png, id=88, 574.5465pt x 460.26956pt>
+<../images/circle_1000episodes/rover.png, id=83, 574.5465pt x 460.26956pt>
 File: ../images/circle_1000episodes/rover.png Graphic file (type png)
 <use ../images/circle_1000episodes/rover.png>
 Package pdftex.def Info: ../images/circle_1000episodes/rover.png  used on input
- line 183.
+ line 185.
 (pdftex.def)             Requested size: 127.47125pt x 102.11642pt.
 File: ./images/slide_template.png Graphic file (type png)
 <use ./images/slide_template.png>
-Package pdftex.def Info: ./images/slide_template.png  used on input line 183.
+Package pdftex.def Info: ./images/slide_template.png  used on input line 185.
 (pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
  [7
 
  <../images/circle_250episodes/rover.png> <../images/circle_500episodes/rover.p
 ng> <../images/circle_1000episodes/rover.png>]
-<../images/triangle_250episodes/rover.png, id=100, 574.5465pt x 460.26956pt>
+<../images/triangle_250episodes/rover.png, id=95, 574.5465pt x 460.26956pt>
 File: ../images/triangle_250episodes/rover.png Graphic file (type png)
 <use ../images/triangle_250episodes/rover.png>
 Package pdftex.def Info: ../images/triangle_250episodes/rover.png  used on inpu
-t line 208.
+t line 210.
 (pdftex.def)             Requested size: 127.47125pt x 102.11642pt.
-<../images/triangle_500episodes/rover.png, id=101, 574.5465pt x 460.26956pt>
+<../images/triangle_500episodes/rover.png, id=96, 574.5465pt x 460.26956pt>
 File: ../images/triangle_500episodes/rover.png Graphic file (type png)
 <use ../images/triangle_500episodes/rover.png>
 Package pdftex.def Info: ../images/triangle_500episodes/rover.png  used on inpu
-t line 208.
+t line 210.
 (pdftex.def)             Requested size: 127.47125pt x 102.11642pt.
-<../images/triangle_1000episodes/rover.png, id=102, 574.5465pt x 460.26956pt>
+<../images/triangle_1000episodes/rover.png, id=97, 574.5465pt x 460.26956pt>
 File: ../images/triangle_1000episodes/rover.png Graphic file (type png)
 <use ../images/triangle_1000episodes/rover.png>
 Package pdftex.def Info: ../images/triangle_1000episodes/rover.png  used on inp
-ut line 208.
+ut line 210.
 (pdftex.def)             Requested size: 127.47125pt x 102.11642pt.
 File: ./images/slide_template.png Graphic file (type png)
 <use ./images/slide_template.png>
-Package pdftex.def Info: ./images/slide_template.png  used on input line 208.
+Package pdftex.def Info: ./images/slide_template.png  used on input line 210.
 (pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
  [8
 
  <../images/triangle_250episodes/rover.png> <../images/triangle_500episodes/rov
 er.png> <../images/triangle_1000episodes/rover.png>]
-<../images/ellipse_250episodes/rover.png, id=111, 574.5465pt x 460.26956pt>
+<../images/ellipse_250episodes/rover.png, id=106, 574.5465pt x 460.26956pt>
 File: ../images/ellipse_250episodes/rover.png Graphic file (type png)
 <use ../images/ellipse_250episodes/rover.png>
 Package pdftex.def Info: ../images/ellipse_250episodes/rover.png  used on input
- line 236.
+ line 238.
 (pdftex.def)             Requested size: 127.47125pt x 102.11642pt.
-<../images/ellipse_500episodes/rover.png, id=112, 574.5465pt x 460.26956pt>
+<../images/ellipse_500episodes/rover.png, id=107, 574.5465pt x 460.26956pt>
 File: ../images/ellipse_500episodes/rover.png Graphic file (type png)
 <use ../images/ellipse_500episodes/rover.png>
 Package pdftex.def Info: ../images/ellipse_500episodes/rover.png  used on input
- line 236.
+ line 238.
 (pdftex.def)             Requested size: 127.47125pt x 102.11642pt.
-<../images/ellipse_1000episodes/rover.png, id=113, 574.5465pt x 460.26956pt>
+<../images/ellipse_1000episodes/rover.png, id=108, 574.5465pt x 460.26956pt>
 File: ../images/ellipse_1000episodes/rover.png Graphic file (type png)
 <use ../images/ellipse_1000episodes/rover.png>
 Package pdftex.def Info: ../images/ellipse_1000episodes/rover.png  used on inpu
-t line 236.
+t line 238.
 (pdftex.def)             Requested size: 127.47125pt x 102.11642pt.
 File: ./images/slide_template.png Graphic file (type png)
 <use ./images/slide_template.png>
-Package pdftex.def Info: ./images/slide_template.png  used on input line 236.
+Package pdftex.def Info: ./images/slide_template.png  used on input line 238.
 (pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
 
 [9
 
  <../images/ellipse_250episodes/rover.png> <../images/ellipse_500episodes/rover
 .png> <../images/ellipse_1000episodes/rover.png>]
-<../images/circle_250episodes/coverage.png, id=122, 489.17757pt x 265.14056pt>
+<../images/circle_250episodes/coverage.png, id=117, 489.17757pt x 265.14056pt>
 File: ../images/circle_250episodes/coverage.png Graphic file (type png)
 <use ../images/circle_250episodes/coverage.png>
 Package pdftex.def Info: ../images/circle_250episodes/coverage.png  used on inp
-ut line 255.
+ut line 257.
 (pdftex.def)             Requested size: 127.47125pt x 69.08865pt.
-<../images/circle_500episodes/coverage.png, id=123, 489.17757pt x 265.14056pt>
+<../images/circle_500episodes/coverage.png, id=118, 489.17757pt x 265.14056pt>
 File: ../images/circle_500episodes/coverage.png Graphic file (type png)
 <use ../images/circle_500episodes/coverage.png>
 Package pdftex.def Info: ../images/circle_500episodes/coverage.png  used on inp
-ut line 255.
+ut line 257.
 (pdftex.def)             Requested size: 127.47125pt x 69.08865pt.
-<../images/circle_1000episodes/coverage.png, id=124, 489.17757pt x 265.14056pt>
+<../images/circle_1000episodes/coverage.png, id=119, 489.17757pt x 265.14056pt>
 
 File: ../images/circle_1000episodes/coverage.png Graphic file (type png)
 <use ../images/circle_1000episodes/coverage.png>
 Package pdftex.def Info: ../images/circle_1000episodes/coverage.png  used on in
-put line 255.
+put line 257.
 (pdftex.def)             Requested size: 127.47125pt x 69.08865pt.
-<../images/triangle_250episodes/coverage.png, id=125, 489.17757pt x 265.14056pt
+<../images/triangle_250episodes/coverage.png, id=120, 489.17757pt x 265.14056pt
 >
 File: ../images/triangle_250episodes/coverage.png Graphic file (type png)
 <use ../images/triangle_250episodes/coverage.png>
 Package pdftex.def Info: ../images/triangle_250episodes/coverage.png  used on i
-nput line 255.
+nput line 257.
 (pdftex.def)             Requested size: 127.47125pt x 69.08865pt.
-<../images/triangle_500episodes/coverage.png, id=126, 489.17757pt x 265.14056pt
+<../images/triangle_500episodes/coverage.png, id=121, 489.17757pt x 265.14056pt
 >
 File: ../images/triangle_500episodes/coverage.png Graphic file (type png)
 <use ../images/triangle_500episodes/coverage.png>
 Package pdftex.def Info: ../images/triangle_500episodes/coverage.png  used on i
-nput line 255.
+nput line 257.
 (pdftex.def)             Requested size: 127.47125pt x 69.08865pt.
-<../images/triangle_1000episodes/coverage.png, id=127, 489.17757pt x 265.14056p
+<../images/triangle_1000episodes/coverage.png, id=122, 489.17757pt x 265.14056p
 t>
 File: ../images/triangle_1000episodes/coverage.png Graphic file (type png)
 <use ../images/triangle_1000episodes/coverage.png>
 Package pdftex.def Info: ../images/triangle_1000episodes/coverage.png  used on 
-input line 255.
+input line 257.
 (pdftex.def)             Requested size: 127.47125pt x 69.08865pt.
-<../images/ellipse_250episodes/coverage.png, id=128, 489.17757pt x 265.14056pt>
+<../images/ellipse_250episodes/coverage.png, id=123, 489.17757pt x 265.14056pt>
 
 File: ../images/ellipse_250episodes/coverage.png Graphic file (type png)
 <use ../images/ellipse_250episodes/coverage.png>
 Package pdftex.def Info: ../images/ellipse_250episodes/coverage.png  used on in
-put line 255.
+put line 257.
 (pdftex.def)             Requested size: 127.47125pt x 69.08865pt.
-<../images/ellipse_500episodes/coverage.png, id=129, 489.17757pt x 265.14056pt>
+<../images/ellipse_500episodes/coverage.png, id=124, 489.17757pt x 265.14056pt>
 
 File: ../images/ellipse_500episodes/coverage.png Graphic file (type png)
 <use ../images/ellipse_500episodes/coverage.png>
 Package pdftex.def Info: ../images/ellipse_500episodes/coverage.png  used on in
-put line 255.
+put line 257.
 (pdftex.def)             Requested size: 127.47125pt x 69.08865pt.
-<../images/ellipse_1000episodes/coverage.png, id=130, 489.17757pt x 265.14056pt
+<../images/ellipse_1000episodes/coverage.png, id=125, 489.17757pt x 265.14056pt
 >
 File: ../images/ellipse_1000episodes/coverage.png Graphic file (type png)
 <use ../images/ellipse_1000episodes/coverage.png>
 Package pdftex.def Info: ../images/ellipse_1000episodes/coverage.png  used on i
-nput line 255.
+nput line 257.
 (pdftex.def)             Requested size: 127.47125pt x 69.08865pt.
 
-Overfull \vbox (3.15117pt too high) detected at line 255
+Overfull \vbox (3.15117pt too high) detected at line 257
  []
 
 File: ./images/slide_template.png Graphic file (type png)
 <use ./images/slide_template.png>
-Package pdftex.def Info: ./images/slide_template.png  used on input line 255.
+Package pdftex.def Info: ./images/slide_template.png  used on input line 257.
 (pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
 [10
 
@@ -1323,72 +1327,72 @@ pisodes/coverage.png> <../images/triangle_500episodes/coverage.png> <../images/
 triangle_1000episodes/coverage.png> <../images/ellipse_250episodes/coverage.png
 > <../images/ellipse_500episodes/coverage.png> <../images/ellipse_1000episodes/
 coverage.png>]
-<../images/circle_250episodes/episode_cost.png, id=145, 486.01575pt x 242.55618
+<../images/circle_250episodes/episode_cost.png, id=140, 486.01575pt x 242.55618
 pt>
 File: ../images/circle_250episodes/episode_cost.png Graphic file (type png)
 <use ../images/circle_250episodes/episode_cost.png>
 Package pdftex.def Info: ../images/circle_250episodes/episode_cost.png  used on
- input line 274.
+ input line 276.
 (pdftex.def)             Requested size: 127.47125pt x 63.61458pt.
-<../images/circle_500episodes/episode_cost.png, id=146, 486.01575pt x 242.55618
+<../images/circle_500episodes/episode_cost.png, id=141, 486.01575pt x 242.55618
 pt>
 File: ../images/circle_500episodes/episode_cost.png Graphic file (type png)
 <use ../images/circle_500episodes/episode_cost.png>
 Package pdftex.def Info: ../images/circle_500episodes/episode_cost.png  used on
- input line 274.
+ input line 276.
 (pdftex.def)             Requested size: 127.47125pt x 63.61458pt.
-<../images/circle_1000episodes/episode_cost.png, id=147, 486.01575pt x 242.5561
+<../images/circle_1000episodes/episode_cost.png, id=142, 486.01575pt x 242.5561
 8pt>
 File: ../images/circle_1000episodes/episode_cost.png Graphic file (type png)
 <use ../images/circle_1000episodes/episode_cost.png>
 Package pdftex.def Info: ../images/circle_1000episodes/episode_cost.png  used o
-n input line 274.
+n input line 276.
 (pdftex.def)             Requested size: 127.47125pt x 63.61458pt.
-<../images/triangle_250episodes/episode_cost.png, id=148, 486.01575pt x 242.556
+<../images/triangle_250episodes/episode_cost.png, id=143, 486.01575pt x 242.556
 18pt>
 File: ../images/triangle_250episodes/episode_cost.png Graphic file (type png)
 <use ../images/triangle_250episodes/episode_cost.png>
 Package pdftex.def Info: ../images/triangle_250episodes/episode_cost.png  used 
-on input line 274.
+on input line 276.
 (pdftex.def)             Requested size: 127.47125pt x 63.61458pt.
-<../images/triangle_500episodes/episode_cost.png, id=149, 486.01575pt x 242.556
+<../images/triangle_500episodes/episode_cost.png, id=144, 486.01575pt x 242.556
 18pt>
 File: ../images/triangle_500episodes/episode_cost.png Graphic file (type png)
 <use ../images/triangle_500episodes/episode_cost.png>
 Package pdftex.def Info: ../images/triangle_500episodes/episode_cost.png  used 
-on input line 274.
+on input line 276.
 (pdftex.def)             Requested size: 127.47125pt x 63.61458pt.
-<../images/triangle_1000episodes/episode_cost.png, id=150, 486.01575pt x 242.55
+<../images/triangle_1000episodes/episode_cost.png, id=145, 486.01575pt x 242.55
 618pt>
 File: ../images/triangle_1000episodes/episode_cost.png Graphic file (type png)
 <use ../images/triangle_1000episodes/episode_cost.png>
 Package pdftex.def Info: ../images/triangle_1000episodes/episode_cost.png  used
- on input line 274.
+ on input line 276.
 (pdftex.def)             Requested size: 127.47125pt x 63.61458pt.
-<../images/ellipse_250episodes/episode_cost.png, id=151, 486.01575pt x 242.5561
+<../images/ellipse_250episodes/episode_cost.png, id=146, 486.01575pt x 242.5561
 8pt>
 File: ../images/ellipse_250episodes/episode_cost.png Graphic file (type png)
 <use ../images/ellipse_250episodes/episode_cost.png>
 Package pdftex.def Info: ../images/ellipse_250episodes/episode_cost.png  used o
-n input line 274.
+n input line 276.
 (pdftex.def)             Requested size: 127.47125pt x 63.61458pt.
-<../images/ellipse_500episodes/episode_cost.png, id=152, 486.01575pt x 242.5561
+<../images/ellipse_500episodes/episode_cost.png, id=147, 486.01575pt x 242.5561
 8pt>
 File: ../images/ellipse_500episodes/episode_cost.png Graphic file (type png)
 <use ../images/ellipse_500episodes/episode_cost.png>
 Package pdftex.def Info: ../images/ellipse_500episodes/episode_cost.png  used o
-n input line 274.
+n input line 276.
 (pdftex.def)             Requested size: 127.47125pt x 63.61458pt.
-<../images/ellipse_1000episodes/episode_cost.png, id=153, 486.01575pt x 242.556
+<../images/ellipse_1000episodes/episode_cost.png, id=148, 486.01575pt x 242.556
 18pt>
 File: ../images/ellipse_1000episodes/episode_cost.png Graphic file (type png)
 <use ../images/ellipse_1000episodes/episode_cost.png>
 Package pdftex.def Info: ../images/ellipse_1000episodes/episode_cost.png  used 
-on input line 274.
+on input line 276.
 (pdftex.def)             Requested size: 127.47125pt x 63.61458pt.
 File: ./images/slide_template.png Graphic file (type png)
 <use ./images/slide_template.png>
-Package pdftex.def Info: ./images/slide_template.png  used on input line 274.
+Package pdftex.def Info: ./images/slide_template.png  used on input line 276.
 (pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
  [11
 
@@ -1398,63 +1402,63 @@ riangle_250episodes/episode_cost.png> <../images/triangle_500episodes/episode_c
 ost.png> <../images/triangle_1000episodes/episode_cost.png> <../images/ellipse_
 250episodes/episode_cost.png> <../images/ellipse_500episodes/episode_cost.png> 
 <../images/ellipse_1000episodes/episode_cost.png>]
-<../images/circle_250episodes/ppo_loss.png, id=168, 325.215pt x 216.81pt>
+<../images/circle_250episodes/ppo_loss.png, id=163, 325.215pt x 216.81pt>
 File: ../images/circle_250episodes/ppo_loss.png Graphic file (type png)
 <use ../images/circle_250episodes/ppo_loss.png>
 Package pdftex.def Info: ../images/circle_250episodes/ppo_loss.png  used on inp
-ut line 293.
+ut line 295.
 (pdftex.def)             Requested size: 99.58464pt x 66.38995pt.
-<../images/circle_500episodes/ppo_loss.png, id=169, 325.215pt x 216.81pt>
+<../images/circle_500episodes/ppo_loss.png, id=164, 325.215pt x 216.81pt>
 File: ../images/circle_500episodes/ppo_loss.png Graphic file (type png)
 <use ../images/circle_500episodes/ppo_loss.png>
 Package pdftex.def Info: ../images/circle_500episodes/ppo_loss.png  used on inp
-ut line 293.
+ut line 295.
 (pdftex.def)             Requested size: 99.58464pt x 66.38995pt.
-<../images/circle_1000episodes/ppo_loss.png, id=170, 325.215pt x 216.81pt>
+<../images/circle_1000episodes/ppo_loss.png, id=165, 325.215pt x 216.81pt>
 File: ../images/circle_1000episodes/ppo_loss.png Graphic file (type png)
 <use ../images/circle_1000episodes/ppo_loss.png>
 Package pdftex.def Info: ../images/circle_1000episodes/ppo_loss.png  used on in
-put line 293.
+put line 295.
 (pdftex.def)             Requested size: 99.58464pt x 66.38995pt.
-<../images/triangle_250episodes/ppo_loss.png, id=171, 325.215pt x 216.81pt>
+<../images/triangle_250episodes/ppo_loss.png, id=166, 325.215pt x 216.81pt>
 File: ../images/triangle_250episodes/ppo_loss.png Graphic file (type png)
 <use ../images/triangle_250episodes/ppo_loss.png>
 Package pdftex.def Info: ../images/triangle_250episodes/ppo_loss.png  used on i
-nput line 293.
+nput line 295.
 (pdftex.def)             Requested size: 99.58464pt x 66.38995pt.
-<../images/triangle_500episodes/ppo_loss.png, id=172, 325.215pt x 216.81pt>
+<../images/triangle_500episodes/ppo_loss.png, id=167, 325.215pt x 216.81pt>
 File: ../images/triangle_500episodes/ppo_loss.png Graphic file (type png)
 <use ../images/triangle_500episodes/ppo_loss.png>
 Package pdftex.def Info: ../images/triangle_500episodes/ppo_loss.png  used on i
-nput line 293.
+nput line 295.
 (pdftex.def)             Requested size: 99.58464pt x 66.38995pt.
-<../images/triangle_1000episodes/ppo_loss.png, id=173, 325.215pt x 216.81pt>
+<../images/triangle_1000episodes/ppo_loss.png, id=168, 325.215pt x 216.81pt>
 File: ../images/triangle_1000episodes/ppo_loss.png Graphic file (type png)
 <use ../images/triangle_1000episodes/ppo_loss.png>
 Package pdftex.def Info: ../images/triangle_1000episodes/ppo_loss.png  used on 
-input line 293.
+input line 295.
 (pdftex.def)             Requested size: 99.58464pt x 66.38995pt.
-<../images/ellipse_250episodes/ppo_loss.png, id=174, 325.215pt x 216.81pt>
+<../images/ellipse_250episodes/ppo_loss.png, id=169, 325.215pt x 216.81pt>
 File: ../images/ellipse_250episodes/ppo_loss.png Graphic file (type png)
 <use ../images/ellipse_250episodes/ppo_loss.png>
 Package pdftex.def Info: ../images/ellipse_250episodes/ppo_loss.png  used on in
-put line 293.
+put line 295.
 (pdftex.def)             Requested size: 99.58464pt x 66.38995pt.
-<../images/ellipse_500episodes/ppo_loss.png, id=175, 325.215pt x 216.81pt>
+<../images/ellipse_500episodes/ppo_loss.png, id=170, 325.215pt x 216.81pt>
 File: ../images/ellipse_500episodes/ppo_loss.png Graphic file (type png)
 <use ../images/ellipse_500episodes/ppo_loss.png>
 Package pdftex.def Info: ../images/ellipse_500episodes/ppo_loss.png  used on in
-put line 293.
+put line 295.
 (pdftex.def)             Requested size: 99.58464pt x 66.38995pt.
-<../images/ellipse_1000episodes/ppo_loss.png, id=176, 325.215pt x 216.81pt>
+<../images/ellipse_1000episodes/ppo_loss.png, id=171, 325.215pt x 216.81pt>
 File: ../images/ellipse_1000episodes/ppo_loss.png Graphic file (type png)
 <use ../images/ellipse_1000episodes/ppo_loss.png>
 Package pdftex.def Info: ../images/ellipse_1000episodes/ppo_loss.png  used on i
-nput line 293.
+nput line 295.
 (pdftex.def)             Requested size: 99.58464pt x 66.38995pt.
 File: ./images/slide_template.png Graphic file (type png)
 <use ./images/slide_template.png>
-Package pdftex.def Info: ./images/slide_template.png  used on input line 293.
+Package pdftex.def Info: ./images/slide_template.png  used on input line 295.
 (pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
 
 [12
@@ -1465,16 +1469,77 @@ pisodes/ppo_loss.png> <../images/triangle_500episodes/ppo_loss.png> <../images/
 triangle_1000episodes/ppo_loss.png> <../images/ellipse_250episodes/ppo_loss.png
 > <../images/ellipse_500episodes/ppo_loss.png> <../images/ellipse_1000episodes/
 ppo_loss.png>]
-<./images/laptop.jpeg, id=191, 3011.25pt x 4015.0pt>
+<../../images/overscan/spiral_circle.png, id=186, 1406.25375pt x 1127.21124pt>
+File: ../../images/overscan/spiral_circle.png Graphic file (type png)
+<use ../../images/overscan/spiral_circle.png>
+Package pdftex.def Info: ../../images/overscan/spiral_circle.png  used on input
+ line 314.
+(pdftex.def)             Requested size: 191.20082pt x 153.25053pt.
+<../../images/overscan/zigzag_circle.png, id=187, 578.16pt x 607.068pt>
+File: ../../images/overscan/zigzag_circle.png Graphic file (type png)
+<use ../../images/overscan/zigzag_circle.png>
+Package pdftex.def Info: ../../images/overscan/zigzag_circle.png  used on input
+ line 314.
+(pdftex.def)             Requested size: 191.20082pt x 200.75916pt.
+File: ./images/slide_template.png Graphic file (type png)
+<use ./images/slide_template.png>
+Package pdftex.def Info: ./images/slide_template.png  used on input line 314.
+(pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
+ [13
+
+ <../../images/overscan/spiral_circle.png (PNG copy)> <../../images/overscan/zi
+gzag_circle.png>]
+<../../images/overscan/spiral_triangle.png, id=195, 1406.25375pt x 1127.21124pt
+>
+File: ../../images/overscan/spiral_triangle.png Graphic file (type png)
+<use ../../images/overscan/spiral_triangle.png>
+Package pdftex.def Info: ../../images/overscan/spiral_triangle.png  used on inp
+ut line 333.
+(pdftex.def)             Requested size: 191.20082pt x 153.25053pt.
+<../../images/overscan/Zigzag_trian.png, id=196, 577.6782pt x 607.068pt>
+File: ../../images/overscan/Zigzag_trian.png Graphic file (type png)
+<use ../../images/overscan/Zigzag_trian.png>
+Package pdftex.def Info: ../../images/overscan/Zigzag_trian.png  used on input 
+line 333.
+(pdftex.def)             Requested size: 191.20082pt x 200.92589pt.
+File: ./images/slide_template.png Graphic file (type png)
+<use ./images/slide_template.png>
+Package pdftex.def Info: ./images/slide_template.png  used on input line 333.
+(pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
+ [14
+
+ <../../images/overscan/spiral_triangle.png (PNG copy)> <../../images/overscan/
+Zigzag_trian.png>]
+<../../images/overscan/spiral_ellipse.png, id=203, 1541.76pt x 1027.84pt>
+File: ../../images/overscan/spiral_ellipse.png Graphic file (type png)
+<use ../../images/overscan/spiral_ellipse.png>
+Package pdftex.def Info: ../../images/overscan/spiral_ellipse.png  used on inpu
+t line 352.
+(pdftex.def)             Requested size: 191.20082pt x 127.46025pt.
+<../../images/overscan/Zigzag_ellipse.png, id=204, 577.6782pt x 607.068pt>
+File: ../../images/overscan/Zigzag_ellipse.png Graphic file (type png)
+<use ../../images/overscan/Zigzag_ellipse.png>
+Package pdftex.def Info: ../../images/overscan/Zigzag_ellipse.png  used on inpu
+t line 352.
+(pdftex.def)             Requested size: 191.20082pt x 200.92589pt.
+File: ./images/slide_template.png Graphic file (type png)
+<use ./images/slide_template.png>
+Package pdftex.def Info: ./images/slide_template.png  used on input line 352.
+(pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
+ [15
+
+ <../../images/overscan/spiral_ellipse.png (PNG copy)> <../../images/overscan/Z
+igzag_ellipse.png>]
+<./images/laptop.jpeg, id=211, 3011.25pt x 4015.0pt>
 File: ./images/laptop.jpeg Graphic file (type jpg)
 <use ./images/laptop.jpeg>
-Package pdftex.def Info: ./images/laptop.jpeg  used on input line 312.
+Package pdftex.def Info: ./images/laptop.jpeg  used on input line 371.
 (pdftex.def)             Requested size: 159.333pt x 212.4019pt.
 File: ./images/slide_template.png Graphic file (type png)
 <use ./images/slide_template.png>
-Package pdftex.def Info: ./images/slide_template.png  used on input line 312.
+Package pdftex.def Info: ./images/slide_template.png  used on input line 371.
 (pdftex.def)             Requested size: 455.23283pt x 256.07838pt.
- [13
+ [16
 
  <./images/laptop.jpeg>]
 \tf@nav=\write7
@@ -1495,11 +1560,11 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: C24A5FD86CB67A96CCD54A56E81A53EF;506.
  ) 
 Here is how much of TeX's memory you used:
- 29726 strings out of 469515
- 597308 string characters out of 5470806
- 960270 words of memory out of 5000000
- 57788 multiletter control sequences out of 15000+600000
- 642977 words of font info for 94 fonts, out of 8000000 for 9000
+ 29768 strings out of 469515
+ 599166 string characters out of 5470806
+ 960456 words of memory out of 5000000
+ 57829 multiletter control sequences out of 15000+600000
+ 641221 words of font info for 88 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  128i,11n,123p,567b,1060s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/
@@ -1507,21 +1572,17 @@ texmf-dist/fonts/type1/public/amsfonts/cm/cmss10.pfb></usr/share/texmf-dist/fon
 ts/type1/public/amsfonts/cm/cmss8.pfb></usr/share/texmf-dist/fonts/type1/public
 /amsfonts/cm/cmssbx10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm
 /cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.p
-fb></usr/share/texmf-dist/fonts/type1/public/nanumtype1/nanumgtmac.pfb></usr/sh
-are/texmf-dist/fonts/type1/public/nanumtype1/nanumgtmad.pfb></usr/share/texmf-d
-ist/fonts/type1/public/nanumtype1/nanumgtmae.pfb></usr/share/texmf-dist/fonts/t
-ype1/public/nanumtype1/nanumgtmb3.pfb></usr/share/texmf-dist/fonts/type1/public
-/nanumtype1/nanumgtmb9.pfb></usr/share/texmf-dist/fonts/type1/public/nanumtype1
-/nanumgtmc0.pfb></usr/share/texmf-dist/fonts/type1/public/nanumtype1/nanumgtmc1
-.pfb></usr/share/texmf-dist/fonts/type1/public/nanumtype1/nanumgtmc2.pfb></usr/
-share/texmf-dist/fonts/type1/public/nanumtype1/nanumgtmc7.pfb></usr/share/texmf
--dist/fonts/type1/public/nanumtype1/nanumgtmc8.pfb></usr/share/texmf-dist/fonts
-/type1/public/nanumtype1/nanumgtmc9.pfb></usr/share/texmf-dist/fonts/type1/publ
-ic/nanumtype1/nanumgtmd5.pfb>
-Output written on main.pdf (13 pages, 4139848 bytes).
+fb></usr/share/texmf-dist/fonts/type1/public/nanumtype1/nanumgtmad.pfb></usr/sh
+are/texmf-dist/fonts/type1/public/nanumtype1/nanumgtmb3.pfb></usr/share/texmf-d
+ist/fonts/type1/public/nanumtype1/nanumgtmb9.pfb></usr/share/texmf-dist/fonts/t
+ype1/public/nanumtype1/nanumgtmc2.pfb></usr/share/texmf-dist/fonts/type1/public
+/nanumtype1/nanumgtmc7.pfb></usr/share/texmf-dist/fonts/type1/public/nanumtype1
+/nanumgtmc8.pfb></usr/share/texmf-dist/fonts/type1/public/nanumtype1/nanumgtmc9
+.pfb>
+Output written on main.pdf (16 pages, 8578133 bytes).
 PDF statistics:
- 283 PDF objects out of 1000 (max. 8388607)
+ 285 PDF objects out of 1000 (max. 8388607)
  146 compressed objects within 2 object streams
- 31 named destinations out of 1000 (max. 500000)
- 275 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 37 named destinations out of 1000 (max. 500000)
+ 305 words of extra memory for PDF output out of 10000 (max. 10000000)
 

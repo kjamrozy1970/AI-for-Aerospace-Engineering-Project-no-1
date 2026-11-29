@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.10.25)  23 NOV 2026 14:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.10.25)  29 NOV 2026 15:06
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -897,265 +897,271 @@ File: ./images/simulation.png Graphic file (type png)
 Package pdftex.def Info: ./images/simulation.png  used on input line 185.
 (pdftex.def)             Requested size: 455.24411pt x 256.07095pt.
  [3]
-<./images/circle_250episodes/rover.png, id=82, 238.491pt x 405.16368pt>
+<./images/circle_250episodes/rover.png, id=82, 574.5465pt x 460.26956pt>
 File: ./images/circle_250episodes/rover.png Graphic file (type png)
 <use ./images/circle_250episodes/rover.png>
 Package pdftex.def Info: ./images/circle_250episodes/rover.png  used on input l
 ine 191.
-(pdftex.def)             Requested size: 136.57462pt x 232.02141pt.
-<./images/circle_500episodes/rover.png, id=84, 238.491pt x 405.16368pt>
+(pdftex.def)             Requested size: 136.57462pt x 109.40645pt.
+<./images/circle_500episodes/rover.png, id=84, 574.5465pt x 460.26956pt>
 File: ./images/circle_500episodes/rover.png Graphic file (type png)
 <use ./images/circle_500episodes/rover.png>
 Package pdftex.def Info: ./images/circle_500episodes/rover.png  used on input l
 ine 192.
-(pdftex.def)             Requested size: 136.57462pt x 232.02141pt.
-<./images/circle_1000episodes/rover.png, id=85, 238.491pt x 392.96812pt>
+(pdftex.def)             Requested size: 136.57462pt x 109.40645pt.
+<./images/circle_1000episodes/rover.png, id=85, 574.5465pt x 460.26956pt>
 File: ./images/circle_1000episodes/rover.png Graphic file (type png)
 <use ./images/circle_1000episodes/rover.png>
 Package pdftex.def Info: ./images/circle_1000episodes/rover.png  used on input 
 line 193.
-(pdftex.def)             Requested size: 136.57462pt x 225.03749pt.
-<./images/circle_250episodes/coverage.png, id=86, 216.81pt x 243.45956pt>
+(pdftex.def)             Requested size: 136.57462pt x 109.40645pt.
+<./images/circle_250episodes/coverage.png, id=86, 489.17757pt x 265.14056pt>
 File: ./images/circle_250episodes/coverage.png Graphic file (type png)
 <use ./images/circle_250episodes/coverage.png>
 Package pdftex.def Info: ./images/circle_250episodes/coverage.png  used on inpu
 t line 198.
-(pdftex.def)             Requested size: 136.57462pt x 153.36917pt.
-<./images/circle_500episodes/coverage.png, id=87, 216.81pt x 243.45956pt>
+(pdftex.def)             Requested size: 136.57462pt x 74.02441pt.
+<./images/circle_500episodes/coverage.png, id=87, 489.17757pt x 265.14056pt>
 File: ./images/circle_500episodes/coverage.png Graphic file (type png)
 <use ./images/circle_500episodes/coverage.png>
 Package pdftex.def Info: ./images/circle_500episodes/coverage.png  used on inpu
 t line 199.
-(pdftex.def)             Requested size: 136.57462pt x 153.36917pt.
-<./images/circle_1000episodes/coverage.png, id=88, 216.81pt x 237.58763pt>
+(pdftex.def)             Requested size: 136.57462pt x 74.02441pt.
+<./images/circle_1000episodes/coverage.png, id=88, 489.17757pt x 265.14056pt>
 File: ./images/circle_1000episodes/coverage.png Graphic file (type png)
 <use ./images/circle_1000episodes/coverage.png>
 Package pdftex.def Info: ./images/circle_1000episodes/coverage.png  used on inp
 ut line 200.
-(pdftex.def)             Requested size: 136.57462pt x 149.67012pt.
- [4 <./images/simulation.png (PNG copy)> <./images/circle_250episodes/rover.png
-> <./images/circle_500episodes/rover.png> <./images/circle_1000episodes/rover.p
-ng>]
-<./images/circle_250episodes/episode_cost.png, id=97, 216.81pt x 221.77856pt>
+(pdftex.def)             Requested size: 136.57462pt x 74.02441pt.
+<./images/circle_250episodes/episode_cost.png, id=89, 486.01575pt x 242.55618pt
+>
 File: ./images/circle_250episodes/episode_cost.png Graphic file (type png)
 <use ./images/circle_250episodes/episode_cost.png>
 Package pdftex.def Info: ./images/circle_250episodes/episode_cost.png  used on 
 input line 205.
-(pdftex.def)             Requested size: 136.57462pt x 139.71107pt.
-<./images/circle_500episodes/episode_cost.png, id=98, 216.81pt x 221.77856pt>
+(pdftex.def)             Requested size: 136.57462pt x 68.15953pt.
+<./images/circle_500episodes/episode_cost.png, id=90, 486.01575pt x 242.55618pt
+>
 File: ./images/circle_500episodes/episode_cost.png Graphic file (type png)
 <use ./images/circle_500episodes/episode_cost.png>
 Package pdftex.def Info: ./images/circle_500episodes/episode_cost.png  used on 
 input line 206.
-(pdftex.def)             Requested size: 136.57462pt x 139.71107pt.
-<./images/circle_1000episodes/episode_cost.png, id=99, 216.81pt x 215.00325pt>
+(pdftex.def)             Requested size: 136.57462pt x 68.15953pt.
+<./images/circle_1000episodes/episode_cost.png, id=91, 486.01575pt x 242.55618p
+t>
 File: ./images/circle_1000episodes/episode_cost.png Graphic file (type png)
 <use ./images/circle_1000episodes/episode_cost.png>
 Package pdftex.def Info: ./images/circle_1000episodes/episode_cost.png  used on
  input line 207.
-(pdftex.def)             Requested size: 136.57462pt x 135.44292pt.
-<./images/circle_250episodes/ppo_loss.png, id=100, 325.215pt x 216.81pt>
+(pdftex.def)             Requested size: 136.57462pt x 68.15953pt.
+<./images/circle_250episodes/ppo_loss.png, id=92, 325.215pt x 216.81pt>
 File: ./images/circle_250episodes/ppo_loss.png Graphic file (type png)
 <use ./images/circle_250episodes/ppo_loss.png>
 Package pdftex.def Info: ./images/circle_250episodes/ppo_loss.png  used on inpu
 t line 212.
 (pdftex.def)             Requested size: 132.01773pt x 88.01266pt.
-<./images/circle_500episodes/ppo_loss.png, id=101, 325.215pt x 216.81pt>
+<./images/circle_500episodes/ppo_loss.png, id=93, 325.215pt x 216.81pt>
 File: ./images/circle_500episodes/ppo_loss.png Graphic file (type png)
 <use ./images/circle_500episodes/ppo_loss.png>
 Package pdftex.def Info: ./images/circle_500episodes/ppo_loss.png  used on inpu
 t line 213.
 (pdftex.def)             Requested size: 132.01773pt x 88.01266pt.
-<./images/circle_1000episodes/ppo_loss.png, id=102, 474.72356pt x 223.13362pt>
+<./images/circle_1000episodes/ppo_loss.png, id=94, 325.215pt x 216.81pt>
 File: ./images/circle_1000episodes/ppo_loss.png Graphic file (type png)
 <use ./images/circle_1000episodes/ppo_loss.png>
 Package pdftex.def Info: ./images/circle_1000episodes/ppo_loss.png  used on inp
 ut line 214.
-(pdftex.def)             Requested size: 191.20169pt x 89.86812pt.
+(pdftex.def)             Requested size: 191.20169pt x 127.47017pt.
 
 Overfull \hbox (4.83627pt too wide) in paragraph at lines 212--215
 [][] [] [] 
  []
 
-<./images/triangle_250episodes/rover.png, id=105, 574.5465pt x 460.26956pt>
+[4 <./images/simulation.png (PNG copy)> <./images/circle_250episodes/rover.png>
+ <./images/circle_500episodes/rover.png> <./images/circle_1000episodes/rover.pn
+g> <./images/circle_250episodes/coverage.png> <./images/circle_500episodes/cove
+rage.png> <./images/circle_1000episodes/coverage.png> <./images/circle_250episo
+des/episode_cost.png> <./images/circle_500episodes/episode_cost.png> <./images/
+circle_1000episodes/episode_cost.png>]
+<./images/triangle_250episodes/rover.png, id=113, 574.5465pt x 460.26956pt>
 File: ./images/triangle_250episodes/rover.png Graphic file (type png)
 <use ./images/triangle_250episodes/rover.png>
 Package pdftex.def Info: ./images/triangle_250episodes/rover.png  used on input
  line 224.
 (pdftex.def)             Requested size: 136.57462pt x 109.40645pt.
-<./images/triangle_500episodes/rover.png, id=106, 574.5465pt x 460.26956pt>
+<./images/triangle_500episodes/rover.png, id=114, 574.5465pt x 460.26956pt>
 File: ./images/triangle_500episodes/rover.png Graphic file (type png)
 <use ./images/triangle_500episodes/rover.png>
 Package pdftex.def Info: ./images/triangle_500episodes/rover.png  used on input
  line 225.
 (pdftex.def)             Requested size: 136.57462pt x 109.40645pt.
-<./images/triangle_1000episodes/rover.png, id=107, 574.5465pt x 460.26956pt>
+<./images/triangle_1000episodes/rover.png, id=115, 574.5465pt x 460.26956pt>
 File: ./images/triangle_1000episodes/rover.png Graphic file (type png)
 <use ./images/triangle_1000episodes/rover.png>
 Package pdftex.def Info: ./images/triangle_1000episodes/rover.png  used on inpu
 t line 226.
 (pdftex.def)             Requested size: 136.57462pt x 109.40645pt.
-[5 <./images/circle_250episodes/coverage.png> <./images/circle_500episodes/cove
-rage.png> <./images/circle_1000episodes/coverage.png> <./images/circle_250episo
-des/episode_cost.png> <./images/circle_500episodes/episode_cost.png> <./images/
-circle_1000episodes/episode_cost.png> <./images/circle_250episodes/ppo_loss.png
-> <./images/circle_500episodes/ppo_loss.png> <./images/circle_1000episodes/ppo_
-loss.png>]
-<./images/triangle_250episodes/coverage.png, id=126, 489.17757pt x 265.14056pt>
+<./images/triangle_250episodes/coverage.png, id=116, 489.17757pt x 265.14056pt>
 
 File: ./images/triangle_250episodes/coverage.png Graphic file (type png)
 <use ./images/triangle_250episodes/coverage.png>
 Package pdftex.def Info: ./images/triangle_250episodes/coverage.png  used on in
 put line 231.
 (pdftex.def)             Requested size: 136.57462pt x 74.02441pt.
-<./images/triangle_500episodes/coverage.png, id=127, 489.17757pt x 265.14056pt>
+<./images/triangle_500episodes/coverage.png, id=117, 489.17757pt x 265.14056pt>
 
 File: ./images/triangle_500episodes/coverage.png Graphic file (type png)
 <use ./images/triangle_500episodes/coverage.png>
 Package pdftex.def Info: ./images/triangle_500episodes/coverage.png  used on in
 put line 232.
 (pdftex.def)             Requested size: 136.57462pt x 74.02441pt.
-<./images/triangle_1000episodes/coverage.png, id=128, 489.17757pt x 265.14056pt
+<./images/triangle_1000episodes/coverage.png, id=118, 489.17757pt x 265.14056pt
 >
 File: ./images/triangle_1000episodes/coverage.png Graphic file (type png)
 <use ./images/triangle_1000episodes/coverage.png>
 Package pdftex.def Info: ./images/triangle_1000episodes/coverage.png  used on i
 nput line 233.
 (pdftex.def)             Requested size: 136.57462pt x 74.02441pt.
-<./images/triangle_250episodes/episode_cost.png, id=129, 486.01575pt x 242.5561
+<./images/triangle_250episodes/episode_cost.png, id=119, 486.01575pt x 242.5561
 8pt>
 File: ./images/triangle_250episodes/episode_cost.png Graphic file (type png)
 <use ./images/triangle_250episodes/episode_cost.png>
 Package pdftex.def Info: ./images/triangle_250episodes/episode_cost.png  used o
 n input line 238.
 (pdftex.def)             Requested size: 136.57462pt x 68.15953pt.
-<./images/triangle_500episodes/episode_cost.png, id=130, 486.01575pt x 242.5561
+<./images/triangle_500episodes/episode_cost.png, id=120, 486.01575pt x 242.5561
 8pt>
 File: ./images/triangle_500episodes/episode_cost.png Graphic file (type png)
 <use ./images/triangle_500episodes/episode_cost.png>
 Package pdftex.def Info: ./images/triangle_500episodes/episode_cost.png  used o
 n input line 239.
 (pdftex.def)             Requested size: 136.57462pt x 68.15953pt.
-<./images/triangle_1000episodes/episode_cost.png, id=131, 486.01575pt x 242.556
+<./images/triangle_1000episodes/episode_cost.png, id=121, 486.01575pt x 242.556
 18pt>
 File: ./images/triangle_1000episodes/episode_cost.png Graphic file (type png)
 <use ./images/triangle_1000episodes/episode_cost.png>
 Package pdftex.def Info: ./images/triangle_1000episodes/episode_cost.png  used 
 on input line 240.
 (pdftex.def)             Requested size: 136.57462pt x 68.15953pt.
-<./images/triangle_250episodes/ppo_loss.png, id=132, 325.215pt x 216.81pt>
+<./images/triangle_250episodes/ppo_loss.png, id=122, 325.215pt x 216.81pt>
 File: ./images/triangle_250episodes/ppo_loss.png Graphic file (type png)
 <use ./images/triangle_250episodes/ppo_loss.png>
 Package pdftex.def Info: ./images/triangle_250episodes/ppo_loss.png  used on in
 put line 245.
 (pdftex.def)             Requested size: 136.57462pt x 91.04965pt.
-<./images/triangle_500episodes/ppo_loss.png, id=133, 325.215pt x 216.81pt>
+<./images/triangle_500episodes/ppo_loss.png, id=123, 325.215pt x 216.81pt>
 File: ./images/triangle_500episodes/ppo_loss.png Graphic file (type png)
 <use ./images/triangle_500episodes/ppo_loss.png>
 Package pdftex.def Info: ./images/triangle_500episodes/ppo_loss.png  used on in
 put line 246.
 (pdftex.def)             Requested size: 136.57462pt x 91.04965pt.
-<./images/triangle_1000episodes/ppo_loss.png, id=134, 325.215pt x 216.81pt>
+<./images/triangle_1000episodes/ppo_loss.png, id=124, 325.215pt x 216.81pt>
 File: ./images/triangle_1000episodes/ppo_loss.png Graphic file (type png)
 <use ./images/triangle_1000episodes/ppo_loss.png>
 Package pdftex.def Info: ./images/triangle_1000episodes/ppo_loss.png  used on i
 nput line 247.
 (pdftex.def)             Requested size: 136.57462pt x 91.04965pt.
-<./images/ellipse_250episodes/rover.png, id=141, 574.5465pt x 460.26956pt>
+ [5 <./images/circle_250episodes/ppo_loss.png> <./images/circle_500episodes/ppo
+_loss.png> <./images/circle_1000episodes/ppo_loss.png> <./images/triangle_250ep
+isodes/rover.png> <./images/triangle_500episodes/rover.png> <./images/triangle_
+1000episodes/rover.png> <./images/triangle_250episodes/coverage.png> <./images/
+triangle_500episodes/coverage.png> <./images/triangle_1000episodes/coverage.png
+> <./images/triangle_250episodes/episode_cost.png> <./images/triangle_500episod
+es/episode_cost.png> <./images/triangle_1000episodes/episode_cost.png>]
+<./images/ellipse_250episodes/rover.png, id=152, 574.5465pt x 460.26956pt>
 File: ./images/ellipse_250episodes/rover.png Graphic file (type png)
 <use ./images/ellipse_250episodes/rover.png>
 Package pdftex.def Info: ./images/ellipse_250episodes/rover.png  used on input 
 line 255.
 (pdftex.def)             Requested size: 136.57462pt x 109.40645pt.
-<./images/ellipse_500episodes/rover.png, id=142, 574.5465pt x 460.26956pt>
+<./images/ellipse_500episodes/rover.png, id=153, 574.5465pt x 460.26956pt>
 File: ./images/ellipse_500episodes/rover.png Graphic file (type png)
 <use ./images/ellipse_500episodes/rover.png>
 Package pdftex.def Info: ./images/ellipse_500episodes/rover.png  used on input 
 line 256.
 (pdftex.def)             Requested size: 136.57462pt x 109.40645pt.
-<./images/ellipse_1000episodes/rover.png, id=143, 574.5465pt x 460.26956pt>
+<./images/ellipse_1000episodes/rover.png, id=154, 574.5465pt x 460.26956pt>
 File: ./images/ellipse_1000episodes/rover.png Graphic file (type png)
 <use ./images/ellipse_1000episodes/rover.png>
 Package pdftex.def Info: ./images/ellipse_1000episodes/rover.png  used on input
  line 257.
 (pdftex.def)             Requested size: 136.57462pt x 109.40645pt.
- [6 <./images/triangle_250episodes/rover.png> <./images/triangle_500episodes/ro
-ver.png> <./images/triangle_1000episodes/rover.png> <./images/triangle_250episo
-des/coverage.png> <./images/triangle_500episodes/coverage.png> <./images/triang
-le_1000episodes/coverage.png> <./images/triangle_250episodes/episode_cost.png> 
-<./images/triangle_500episodes/episode_cost.png> <./images/triangle_1000episode
-s/episode_cost.png> <./images/triangle_250episodes/ppo_loss.png> <./images/tria
-ngle_500episodes/ppo_loss.png> <./images/triangle_1000episodes/ppo_loss.png>]
-<./images/ellipse_250episodes/coverage.png, id=165, 489.17757pt x 265.14056pt>
+<./images/ellipse_250episodes/coverage.png, id=155, 489.17757pt x 265.14056pt>
 File: ./images/ellipse_250episodes/coverage.png Graphic file (type png)
 <use ./images/ellipse_250episodes/coverage.png>
 Package pdftex.def Info: ./images/ellipse_250episodes/coverage.png  used on inp
 ut line 262.
 (pdftex.def)             Requested size: 136.57462pt x 74.02441pt.
-<./images/ellipse_500episodes/coverage.png, id=166, 489.17757pt x 265.14056pt>
+<./images/ellipse_500episodes/coverage.png, id=156, 489.17757pt x 265.14056pt>
 File: ./images/ellipse_500episodes/coverage.png Graphic file (type png)
 <use ./images/ellipse_500episodes/coverage.png>
 Package pdftex.def Info: ./images/ellipse_500episodes/coverage.png  used on inp
 ut line 263.
 (pdftex.def)             Requested size: 136.57462pt x 74.02441pt.
-<./images/ellipse_1000episodes/coverage.png, id=167, 489.17757pt x 265.14056pt>
+<./images/ellipse_1000episodes/coverage.png, id=157, 489.17757pt x 265.14056pt>
 
 File: ./images/ellipse_1000episodes/coverage.png Graphic file (type png)
 <use ./images/ellipse_1000episodes/coverage.png>
 Package pdftex.def Info: ./images/ellipse_1000episodes/coverage.png  used on in
 put line 264.
 (pdftex.def)             Requested size: 136.57462pt x 74.02441pt.
-<./images/ellipse_250episodes/episode_cost.png, id=168, 486.01575pt x 242.55618
+<./images/ellipse_250episodes/episode_cost.png, id=158, 486.01575pt x 242.55618
 pt>
 File: ./images/ellipse_250episodes/episode_cost.png Graphic file (type png)
 <use ./images/ellipse_250episodes/episode_cost.png>
 Package pdftex.def Info: ./images/ellipse_250episodes/episode_cost.png  used on
  input line 269.
 (pdftex.def)             Requested size: 136.57462pt x 68.15953pt.
-<./images/ellipse_500episodes/episode_cost.png, id=169, 486.01575pt x 242.55618
+<./images/ellipse_500episodes/episode_cost.png, id=159, 486.01575pt x 242.55618
 pt>
 File: ./images/ellipse_500episodes/episode_cost.png Graphic file (type png)
 <use ./images/ellipse_500episodes/episode_cost.png>
 Package pdftex.def Info: ./images/ellipse_500episodes/episode_cost.png  used on
  input line 270.
 (pdftex.def)             Requested size: 136.57462pt x 68.15953pt.
-<./images/ellipse_1000episodes/episode_cost.png, id=170, 486.01575pt x 242.5561
+<./images/ellipse_1000episodes/episode_cost.png, id=160, 486.01575pt x 242.5561
 8pt>
 File: ./images/ellipse_1000episodes/episode_cost.png Graphic file (type png)
 <use ./images/ellipse_1000episodes/episode_cost.png>
 Package pdftex.def Info: ./images/ellipse_1000episodes/episode_cost.png  used o
 n input line 271.
 (pdftex.def)             Requested size: 136.57462pt x 68.15953pt.
-<./images/ellipse_250episodes/ppo_loss.png, id=171, 325.215pt x 216.81pt>
+<./images/ellipse_250episodes/ppo_loss.png, id=161, 325.215pt x 216.81pt>
 File: ./images/ellipse_250episodes/ppo_loss.png Graphic file (type png)
 <use ./images/ellipse_250episodes/ppo_loss.png>
 Package pdftex.def Info: ./images/ellipse_250episodes/ppo_loss.png  used on inp
 ut line 276.
 (pdftex.def)             Requested size: 136.57462pt x 91.04965pt.
-<./images/ellipse_500episodes/ppo_loss.png, id=172, 325.215pt x 216.81pt>
+<./images/ellipse_500episodes/ppo_loss.png, id=162, 325.215pt x 216.81pt>
 File: ./images/ellipse_500episodes/ppo_loss.png Graphic file (type png)
 <use ./images/ellipse_500episodes/ppo_loss.png>
 Package pdftex.def Info: ./images/ellipse_500episodes/ppo_loss.png  used on inp
 ut line 277.
 (pdftex.def)             Requested size: 136.57462pt x 91.04965pt.
-<./images/ellipse_1000episodes/ppo_loss.png, id=173, 325.215pt x 216.81pt>
+<./images/ellipse_1000episodes/ppo_loss.png, id=163, 325.215pt x 216.81pt>
 File: ./images/ellipse_1000episodes/ppo_loss.png Graphic file (type png)
 <use ./images/ellipse_1000episodes/ppo_loss.png>
 Package pdftex.def Info: ./images/ellipse_1000episodes/ppo_loss.png  used on in
 put line 278.
 (pdftex.def)             Requested size: 136.57462pt x 91.04965pt.
- [7 <./images/ellipse_250episodes/rover.png> <./images/ellipse_500episodes/rove
-r.png> <./images/ellipse_1000episodes/rover.png> <./images/ellipse_250episodes/
-coverage.png> <./images/ellipse_500episodes/coverage.png> <./images/ellipse_100
-0episodes/coverage.png> <./images/ellipse_250episodes/episode_cost.png> <./imag
-es/ellipse_500episodes/episode_cost.png> <./images/ellipse_1000episodes/episode
-_cost.png> <./images/ellipse_250episodes/ppo_loss.png> <./images/ellipse_500epi
-sodes/ppo_loss.png> <./images/ellipse_1000episodes/ppo_loss.png>]
-(./main.bbl) [8] (./main.aux)
+ [6 <./images/triangle_250episodes/ppo_loss.png> <./images/triangle_500episodes
+/ppo_loss.png> <./images/triangle_1000episodes/ppo_loss.png> <./images/ellipse_
+250episodes/rover.png> <./images/ellipse_500episodes/rover.png> <./images/ellip
+se_1000episodes/rover.png> <./images/ellipse_250episodes/coverage.png> <./image
+s/ellipse_500episodes/coverage.png> <./images/ellipse_1000episodes/coverage.png
+> <./images/ellipse_250episodes/episode_cost.png> <./images/ellipse_500episodes
+/episode_cost.png> <./images/ellipse_1000episodes/episode_cost.png> <./images/e
+llipse_250episodes/ppo_loss.png> <./images/ellipse_500episodes/ppo_loss.png> <.
+/images/ellipse_1000episodes/ppo_loss.png>]
+(./main.bbl [7]) [8] (./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
 Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: B6AEA635DBF1A8ACFA9A8AC78BE038C0;1067.
  ) 
@@ -1182,9 +1188,9 @@ exmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texmf-dist/fonts/
 type1/public/amsfonts/cm/cmr8.pfb></usr/share/texmf-dist/fonts/type1/public/ams
 fonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/symbols/
 msbm10.pfb>
-Output written on main.pdf (8 pages, 2484259 bytes).
+Output written on main.pdf (8 pages, 2697399 bytes).
 PDF statistics:
- 472 PDF objects out of 1000 (max. 8388607)
+ 473 PDF objects out of 1000 (max. 8388607)
  168 compressed objects within 2 object streams
  39 named destinations out of 1000 (max. 500000)
  254 words of extra memory for PDF output out of 10000 (max. 10000000)
