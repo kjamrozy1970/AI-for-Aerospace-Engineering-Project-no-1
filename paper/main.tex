@@ -42,7 +42,7 @@
 \setlength{\parskip}{0pt}
 
 \title{Aircraft Structure Scanning with Optimal Path Finding}
-\author{Krzysztof Jamrozy}
+\author{Krzysztof Jamrozy \and Ashley Duong \and YounHoon Jo}
 \date{\today}
 
 \begin{document}
@@ -126,7 +126,7 @@ While communication architecture is designed on simple TCP server-client model:
 \end{figure}
 
 
-\section{Classical Geometry with Dynamic Programming}
+\section{Classical Geometry}
 
 Decomposition is the process of dividing a complex object into simpler components or removing additional features to obtain simpler elements. The idea is to simplify complex shapes of aircraft structures into shapes that are easier to analyze. This approach requires some practice, but once mastered, it allows us to approximate or even fully calculate complex geometries.
 
@@ -136,11 +136,9 @@ For more curved shapes, it is feasible to draw a grid over the shape and treat i
 
 Another solution is Morse cellular decomposition. This method uses the critical points of a given function, such that
 
-\[ dh_p = \left[ \frac{\partial h}{\partial x_1}(p) \quad \ldots \quad \frac{\partial h}{\partial x_N}(p) \right] \]
-
-where
-
-\[ \frac{\partial h}{\partial x_1}(p) = \ldots = \frac{\partial h}{\partial x_N}(p)= 0,\]
+\begin{equation}
+  dh_p = \left[ \frac{\partial h}{\partial x_1}(p) \quad \ldots \quad \frac{\partial h}{\partial x_N}(p) \right] \quad \mathrm{where} \quad \frac{\partial h}{\partial x_1}(p) = \ldots = \frac{\partial h}{\partial x_N}(p)= 0,
+\end{equation}
 
 A critical point is non-degenerate if the Hessian matrix is nonsingular \cite{carriege2002morse}: 
 
@@ -160,6 +158,27 @@ H_h(p) =
 \end{equation}
 
 By combining these decomposition methods, we can estimate the length (and time) of the complete path required to cover the shape or shapes.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.4\textwidth, keepaspectratio]{./images/overscan/zigzag_circle.png}
+  \includegraphics[width=0.5\textwidth, keepaspectratio]{./images/overscan/spiral_circle.png}
+  \caption{Zigzag and spiral path for circle from convex path planning}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.4\textwidth, keepaspectratio]{./images/overscan/Zigzag_trian.png}
+  \includegraphics[width=0.5\textwidth, keepaspectratio]{./images/overscan/spiral_triangle.png}
+  \caption{Zigzag and spiral path for triangle from convex path planning}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.4\textwidth, keepaspectratio]{./images/overscan/Zigzag_ellipse.png}
+  \includegraphics[width=0.5\textwidth, keepaspectratio]{./images/overscan/spiral_ellipse.png}
+  \caption{Zigzag and spiral path for ellipse from convex path planning}
+\end{figure}
 
 \section{PPO-based Path Planning}
 AI models are widely used in optimal path planning \cite{kufa2025pathplanning}. Most of the work is focused on obstacle avoidance or exploration management. Machine Learning in robotics requires flexibility to adjust robot behavior during operation. Reinforcement Learning offers significant advantages in robot control, but training a machine outside simulation could be dangerous. One promising approach is Proximal Policy Optimization (PPO) introduced by OpenAI \cite{schulman2017ppo}. The  idea is to use 2 components: the Actor and the Critic. The first one is responsible for generating/adjusting policies and the second one for estimating expected future returns. The advantage estimate indicates whether a selected action is better or worse than expected. Changes in action probabilities are represented by the policy probability ratio:
@@ -281,6 +300,7 @@ Results of cost and loss functions for cicle \& triangle are similiar (figures \
 
 \section{Results \& Discussion}
 The comparison of different training stages highlights several important aspects of PPO-based coverage planning. Increasing the number of training episodes does not necessarily improve scanning performance, as suggested by the behavior observed after 1000 episodes. Furthermore, achieving high surface coverage does not guarantee an efficient trajectory, since previously scanned areas may be revisited. These observations emphasize the importance of balancing coverage, path efficiency, and training stability. Further evaluation is required to determine whether the observed performance differences result from the reward function, policy updates, or variations between training runs (different seeds). Important notice for choosing a seed, sometimes agent is stuck in minigless constant rotations. It is coused by reward system, the agent treat rotating as lesser punishment than exploring on its own. The unexpected begin could be coused by random movement to find the object like in ellipse example. The rover must explore the envinronment before it starts to scan.
+
 
 \section{Conclusion}
 
